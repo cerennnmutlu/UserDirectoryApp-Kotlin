@@ -1,0 +1,36 @@
+<resources>
+    <string name="app_name">User Directory</string>
+    
+    <!-- Main Activity -->
+    <string name="search_users">Kullanıcı Ara...</string>
+    <string name="loading">Yükleniyor...</string>
+    <string name="error_loading_users">Kullanıcılar yüklenirken hata oluştu</string>
+    <string name="no_users_found">Kullanıcı bulunamadı</string>
+    <string name="retry">Tekrar Dene</string>
+    
+    <!-- User Detail Activity -->
+    <string name="user_details">Kullanıcı Detayları</string>
+    <string name="contact_info">İletişim Bilgileri</string>
+    <string name="address_info">Adres Bilgileri</string>
+    <string name="company_info">Şirket Bilgileri</string>
+    
+    <!-- User Info Labels -->
+    <string name="name">İsim</string>
+    <string name="username">Kullanıcı Adı</string>
+    <string name="email">E-posta</string>
+    <string name="phone">Telefon</string>
+    <string name="website">Website</string>
+    <string name="address">Adres</string>
+    <string name="company">Şirket</string>
+    <string name="company_slogan">Slogan</string>
+    
+    <!-- Actions -->
+    <string name="call">Ara</string>
+    <string name="email_action">E-posta Gönder</string>
+    <string name="visit_website">Website\'i Ziyaret Et</string>
+    
+    <!-- Error Messages -->
+    <string name="network_error">İnternet bağlantısını kontrol edin</string>
+    <string name="server_error">Sunucu hatası</string>
+    <string name="unknown_error">Bilinmeyen hata</string>
+</resources>
